@@ -1,0 +1,56 @@
+#Program 1
+num <- 12
+if(num%%2==0){
+print("Even Number")
+}else{
+print("Odd Number")
+}
+
+#Program 2
+marks <- c(90,5,85,70,95)
+print(sort(marks))
+
+#Program 3
+mark <- 85
+if(mark >= 90){
+print("A Grade")
+}else if(mark >= 75){
+print("B Grade")
+}else if(mark >= 50){
+print("C Grade")
+}else{
+print("Fail")
+}
+
+#Program 4
+total <- 0
+for(i in 1:10){
+total <- total + i
+}
+print(total)
+
+#Program 5
+student <- data.frame(
+ID = c(101, 102, 103),
+Name = c("Arun", "Priya", "Samyutha"),
+Mark = c(85, 90, 75)
+)
+print(student)
+
+#Program 6
+#Calculate average
+print(mean(marks))
+
+#Find highest mark
+print(max(marks))
+
+#Find lowest mark
+print(min(marks))
+
+#Find students scoring above 80
+print(student[student$marks > 80,])
+
+#Draw bar chart
+barplot(marks, name.arg = name, main = "Student Performance", xlab = "Students", ylab = "Marks")
+
+
